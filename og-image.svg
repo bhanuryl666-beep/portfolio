@@ -1,0 +1,41 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="630" viewBox="0 0 1200 630" role="img" aria-labelledby="title desc">
+  <title id="title">Murumuri Banu Prakash Chari Portfolio Share Image</title>
+  <desc id="desc">Colorful portfolio card for an aspiring AI Engineer and Web Developer.</desc>
+  <defs>
+    <linearGradient id="bg" x1="0" x2="1" y1="0" y2="1">
+      <stop offset="0" stop-color="#080b16"/>
+      <stop offset="0.48" stop-color="#111827"/>
+      <stop offset="1" stop-color="#1e1b4b"/>
+    </linearGradient>
+    <linearGradient id="accent" x1="0" x2="1">
+      <stop offset="0" stop-color="#22d3ee"/>
+      <stop offset="0.55" stop-color="#f43f5e"/>
+      <stop offset="1" stop-color="#f59e0b"/>
+    </linearGradient>
+    <filter id="blur">
+      <feGaussianBlur stdDeviation="45"/>
+    </filter>
+  </defs>
+  <rect width="1200" height="630" fill="url(#bg)"/>
+  <circle cx="150" cy="120" r="145" fill="#22d3ee" opacity=".28" filter="url(#blur)"/>
+  <circle cx="1040" cy="120" r="150" fill="#f43f5e" opacity=".26" filter="url(#blur)"/>
+  <circle cx="650" cy="560" r="170" fill="#4f46e5" opacity=".28" filter="url(#blur)"/>
+  <path d="M0 470 C210 390 338 540 560 458 C745 390 875 336 1200 412 L1200 630 L0 630 Z" fill="url(#accent)" opacity=".18"/>
+  <rect x="72" y="72" width="1056" height="486" rx="36" fill="#ffffff" opacity=".08" stroke="#ffffff" stroke-opacity=".22"/>
+  <rect x="92" y="92" width="96" height="96" rx="28" fill="url(#accent)"/>
+  <text x="140" y="154" text-anchor="middle" font-family="Inter, Arial, sans-serif" font-size="34" font-weight="900" fill="#07111f">BP</text>
+  <text x="92" y="248" font-family="Inter, Arial, sans-serif" font-size="28" font-weight="900" fill="#67e8f9">ASPIRING AI ENGINEER • WEB DEVELOPER • STUDENT</text>
+  <text x="92" y="340" font-family="Inter, Arial, sans-serif" font-size="66" font-weight="900" fill="#ffffff">Murumuri Banu</text>
+  <text x="92" y="416" font-family="Inter, Arial, sans-serif" font-size="66" font-weight="900" fill="#ffffff">Prakash Chari</text>
+  <text x="92" y="486" font-family="Inter, Arial, sans-serif" font-size="30" font-weight="800" fill="#dbeafe">Passionate about AI &amp; Technology | Building the Future</text>
+  <text x="92" y="532" font-family="Inter, Arial, sans-serif" font-size="24" font-weight="800" fill="#cbd5e1">Guntur, Andhra Pradesh, India  •  #Portfolio #AI</text>
+  <g transform="translate(860 150)">
+    <rect x="0" y="0" width="218" height="270" rx="32" fill="#ffffff" opacity=".12" stroke="#ffffff" stroke-opacity=".25"/>
+    <circle cx="109" cy="76" r="46" fill="#ffd7ad"/>
+    <path d="M63 78 C70 23 148 22 156 80 C128 58 92 58 63 78Z" fill="#111827"/>
+    <path d="M44 238 C52 158 166 158 174 238Z" fill="#4f46e5"/>
+    <rect x="34" y="182" width="150" height="78" rx="16" fill="#07111f" stroke="#ffffff" stroke-opacity=".18"/>
+    <rect x="56" y="204" width="94" height="9" rx="5" fill="#22d3ee"/>
+    <rect x="56" y="225" width="70" height="9" rx="5" fill="#f43f5e"/>
+  </g>
+</svg>
